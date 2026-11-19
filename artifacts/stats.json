@@ -1,0 +1,12 @@
+{
+  "documents": 100000,
+  "tokens": 5332140,
+  "vocabulary_size": 161900,
+  "postings": 3855090,
+  "max_posting_length": 87168,
+  "min_posting_length": 1,
+  "average_posting_length": 23.811550339715875,
+  "average_unique_terms_per_document": 38.5509,
+  "index_build_seconds": 341.38481312495423,
+  "max_num_docs_requested": 100000
+}
